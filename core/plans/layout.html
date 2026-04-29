@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonbon Contorl Panel Layout</title>
+    <style>
+        *, *::before, *::after{
+            box-sizing: border-box;
+        }
+        body {
+            display: flex;
+            flex-direction: column;
+            background-color: rgb(32, 32, 32);
+            color: white;
+        }
+        .row{
+            display: flex;
+            gap: 8px;
+            margin: 8px;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .encoder{
+            width: 64px;
+            height: 64px;
+            border-radius: 32px;
+            background-color: rgb(125, 125, 125);
+        }
+        .display{
+            width: 128px;
+            height: 64px;
+            background-color: black;
+            padding: 8px;
+        }
+        .spacer{
+            flex-grow: 1;
+        }
+        .knob{
+            width: 32px;
+            height: 32px;
+            border-radius: 32px;
+            background-color: rgb(255, 111, 0);
+        }
+        .button {
+            width: 32px;
+            height: 16px;
+            background-color: aqua;
+            border-radius: 999px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: black;
+        }
+        .type2 {
+            width: 32px;
+            height: 32px;
+            background-color: rgb(140, 140, 140);
+            border-radius: 999px;
+        }
+        .type3 {
+            width: 32px;
+            height: 32px;
+            background-color: rgb(206, 206, 206);
+            border-radius: 999px;
+        }
+        .type4 {
+            width: 32px;
+            height: 16px;
+            background-color: rgb(255, 196, 0);
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="row"> <!-- Encoder, knobs and display... our mortal enemies lol -->
+        <div class="encoder"></div>
+        <div class="display">placeholder for later</div>
+        <div class="spacer"></div>
+        <div class="knob"></div>
+        <div class="knob"></div>
+        <div class="knob"></div>
+        <div class="knob"></div>
+    </div>
+    <div class="row"> <!-- Buttons -->
+        <div class="group column">
+            <div class="row"> <!-- grays — OSC select: 0=OSC1, 1=OSC2, 2=OSC3, 3=reserved -->
+                <div class="button type2">0</div>
+                <div class="button type2">1</div>
+                <div class="button type2">2</div>
+                <div class="button type2">3</div>
+            </div>
+            <div class="row"> <!-- blue UP left — param 0↑, 1↑, 2↑, 3↑  (Wave/Transpose/PW/Bend) -->
+                <div class="button">11</div>
+                <div class="button">12</div>
+                <div class="button">13</div>
+                <div class="button">14</div>
+            </div>
+            <div class="row"> <!-- blue DOWN left — param 0↓, 1↓, 2↓, 3↓ -->
+                <div class="button">21</div>
+                <div class="button">22</div>
+                <div class="button">23</div>
+                <div class="button">24</div>
+            </div>
+        </div>
+        <div class="group column">
+            <div class="row"> <!-- whites — engine select: 4=OSC, 5=FX, 6=VOICE, 7=?, 8=? -->
+                <div class="button type3">4</div>
+                <div class="button type3">5</div>
+                <div class="button type3">6</div>
+                <div class="button type3">7</div>
+                <div class="button type3">8</div>
+            </div>
+            <div class="row">  <!-- blue UP right — param 4↑, 5↑, 6↑, 7↑  (Atk/Dec/Sus/Rel) -->
+                <div class="button">15</div>
+                <div class="button">16</div>
+                <div class="button">17</div>
+                <div class="button">18</div>
+            </div>
+            <div class="row"> <!-- blue DOWN right — param 4↓, 5↓, 6↓, 7↓ -->
+                <div class="button">25</div>
+                <div class="button">26</div>
+                <div class="button">27</div>
+                <div class="button">28</div>
+            </div>
+        </div>
+        <div class="group column">
+            <div class="row"> <!-- yellow pair 1: Oct− / Oct+ -->
+                <div class="button type4">9</div>
+                <div class="button type4">10</div>
+            </div>
+            <div class="row"> <!-- yellow pair 2: Glide− / Glide+ -->
+                <div class="button type4">19</div>
+                <div class="button type4">20</div>
+            </div>
+            <div class="row"> <!-- yellow pair 3: Mono off / Mono on -->
+                <div class="button type4">29</div>
+                <div class="button type4">30</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pio run:*)",
+      "Bash(where pio:*)",
+      "Read(//c/Users/Celestia/Desktop/Rhode/Synths/Bonbon/core/$USERPROFILE/.platformio/penv/Scripts/**)",
+      "Read(//c/Users/Celestia/.platformio/penv/Scripts/**)",
+      "Bash(\"C:/Users/Celestia/.platformio/penv/Scripts/pio.exe\" run:*)",
+      "Bash(python3 -c ' *)",
+      "Bash(node -e ' *)",
+      "Bash(grep -E \"\\\\.\\(md|txt|json|ini\\)$\")"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /c/Users/Celestia/Desktop/Synths/Bonbon/keyctrl/*.cpp)",
+      "Bash(grep -E \"\\\\.\\(c|cpp|h\\)$\")",
+      "Bash(wc -l /c/Users/Celestia/Desktop/Synths/Bonbon/keyctrl/*.c /c/Users/Celestia/Desktop/Synths/Bonbon/keyctrl/*.h)"
+    ]
+  }
+}

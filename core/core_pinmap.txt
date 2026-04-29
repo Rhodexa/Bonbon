@@ -1,0 +1,18 @@
+ESP32-S3 (FH4R2 — 4 MB flash, 2 MB PSRAM)   +   PCM5102A external DAC
+────────────────────────────────────────────────────────────────────────
+PCM5102A I2S            BCK  1   WS/LRCK  3   DIN  2
+OLED I2C (SH1106)       SDA  9   SCL     10
+MIDI RX (key controller) 8   (UART1)
+Encoder                 A   11   B    12   BTN  13
+Analog knobs K0–K3       7    6    5    4
+
+Row 1:  5V  GND  3V3  13  12  11  10   9   8
+Row 2:  TX  RX    1   2   3   4   5   6   7
+
+PCM5102A wiring notes:
+  SCK  → GND   (enables internal PLL — no master clock needed)
+  FMT  → GND   (standard I2S format)
+  XMT  → 3V3   (always unmuted)
+  FLT  → GND   (normal latency filter)
+  DEMP → GND   (no de-emphasis)
+  VCC  → 3V3,  AGND + DGND → GND
